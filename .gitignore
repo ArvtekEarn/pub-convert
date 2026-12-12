@@ -1,0 +1,4 @@
+dist/
+tests/fixtures/corpus/
+tests/fixtures/fuzz/
+node_modules/

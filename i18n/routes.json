@@ -1,0 +1,240 @@
+{
+ "_ui": {
+  "en": {
+   "guides": "Guides",
+   "home": "Publisher converter (all formats)"
+  },
+  "fr": {
+   "guides": "Guides",
+   "home": "Convertisseur Publisher (tous les formats)"
+  },
+  "de": {
+   "guides": "Anleitungen",
+   "home": "Publisher-Konverter (alle Formate)"
+  },
+  "it": {
+   "guides": "Guide",
+   "home": "Convertitore Publisher (tutti i formati)"
+  },
+  "nl": {
+   "guides": "Handleidingen",
+   "home": "Publisher-converter (alle formaten)"
+  }
+ },
+ "pptx": {
+  "en": {
+   "slug": "pub-to-pptx",
+   "title": "PUB to PPTX converter – Publisher file to editable PowerPoint, free",
+   "desc": "Convert a Publisher .pub file to an editable PowerPoint .pptx online: one slide per page, every text box kept whole at its place. Free, nothing uploaded.",
+   "h1": "Convert .pub to PowerPoint (.pptx)",
+   "lead": "Drop your Publisher file below and download a PowerPoint presentation with one slide per page, the same page size, and every text box, picture and shape where it was. Text boxes stay whole and editable, they are not cut into lines.",
+   "how_h": "How to convert a .pub file to PowerPoint",
+   "steps": [
+    "Drop one or more .pub files in the box above. The conversion runs in your browser: nothing is uploaded.",
+    "Check the preview of each page and the list of what cannot be converted.",
+    "Click PowerPoint (.pptx). Open the file in PowerPoint, PowerPoint for the web, Google Slides, Keynote or LibreOffice Impress.",
+    "To print it like the original, keep the slide size: it is the Publisher page size."
+   ]
+  },
+  "fr": {
+   "slug": "pub-en-pptx",
+   "title": "Convertir PUB en PPTX – fichier Publisher en PowerPoint modifiable, gratuit",
+   "desc": "Convertissez un fichier Publisher .pub en PowerPoint .pptx modifiable en ligne : une diapositive par page, chaque zone de texte entière à sa place. Gratuit, rien n’est envoyé.",
+   "h1": "Convertir un .pub en PowerPoint (.pptx)",
+   "lead": "Déposez votre fichier Publisher ci-dessous et téléchargez une présentation PowerPoint, une diapositive par page, au même format, avec chaque zone de texte, image et forme à sa place. Les zones de texte restent entières et modifiables, elles ne sont pas découpées en lignes.",
+   "how_h": "Comment convertir un fichier .pub en PowerPoint",
+   "steps": [
+    "Déposez un ou plusieurs fichiers .pub dans le cadre ci-dessus. La conversion se fait dans votre navigateur : rien n’est envoyé.",
+    "Vérifiez l’aperçu de chaque page et la liste de ce qui ne peut pas être converti.",
+    "Cliquez sur PowerPoint (.pptx). Ouvrez le fichier dans PowerPoint, PowerPoint pour le web, Google Slides, Keynote ou LibreOffice Impress.",
+    "Pour l’imprimer comme l’original, gardez la taille des diapositives : c’est le format de la page Publisher."
+   ]
+  },
+  "de": {
+   "slug": "pub-in-pptx",
+   "title": "PUB in PPTX umwandeln – Publisher-Datei als bearbeitbares PowerPoint, kostenlos",
+   "desc": "Publisher-Datei (.pub) online in bearbeitbares PowerPoint (.pptx) umwandeln: eine Folie pro Seite, jedes Textfeld vollständig an seinem Platz. Kostenlos, kein Upload.",
+   "h1": ".pub in PowerPoint (.pptx) umwandeln",
+   "lead": "Ziehen Sie Ihre Publisher-Datei hierher und laden Sie eine PowerPoint-Präsentation herunter: eine Folie pro Seite, gleiches Format, jedes Textfeld, Bild und jede Form an ihrem Platz. Textfelder bleiben ganz und bearbeitbar, sie werden nicht in Zeilen zerlegt.",
+   "how_h": "So wandeln Sie eine .pub-Datei in PowerPoint um",
+   "steps": [
+    "Ziehen Sie eine oder mehrere .pub-Dateien in das Feld oben. Die Umwandlung läuft in Ihrem Browser: nichts wird hochgeladen.",
+    "Prüfen Sie die Vorschau jeder Seite und die Liste dessen, was nicht umgewandelt werden kann.",
+    "Klicken Sie auf PowerPoint (.pptx). Öffnen Sie die Datei in PowerPoint, PowerPoint im Web, Google Präsentationen, Keynote oder LibreOffice Impress.",
+    "Um wie das Original zu drucken, behalten Sie die Foliengröße: sie entspricht dem Publisher-Seitenformat."
+   ]
+  },
+  "it": {
+   "slug": "pub-in-pptx",
+   "title": "Convertire PUB in PPTX – file Publisher in PowerPoint modificabile, gratis",
+   "desc": "Converti un file Publisher .pub in PowerPoint .pptx modificabile online: una diapositiva per pagina, ogni casella di testo intera al suo posto. Gratis, nessun caricamento.",
+   "h1": "Convertire un .pub in PowerPoint (.pptx)",
+   "lead": "Trascina qui il tuo file Publisher e scarica una presentazione PowerPoint con una diapositiva per pagina, lo stesso formato e ogni casella di testo, immagine e forma al suo posto. Le caselle di testo restano intere e modificabili, non vengono spezzate in righe.",
+   "how_h": "Come convertire un file .pub in PowerPoint",
+   "steps": [
+    "Trascina uno o più file .pub nel riquadro qui sopra. La conversione avviene nel browser: nulla viene caricato.",
+    "Controlla l’anteprima di ogni pagina e l’elenco di ciò che non si può convertire.",
+    "Clicca su PowerPoint (.pptx). Apri il file in PowerPoint, PowerPoint per il web, Presentazioni Google, Keynote o LibreOffice Impress.",
+    "Per stamparlo come l’originale, mantieni la dimensione delle diapositive: è il formato della pagina Publisher."
+   ]
+  },
+  "nl": {
+   "slug": "pub-naar-pptx",
+   "title": "PUB naar PPTX omzetten – Publisher-bestand naar bewerkbare PowerPoint, gratis",
+   "desc": "Zet een Publisher .pub-bestand online om naar een bewerkbare PowerPoint .pptx: één dia per pagina, elk tekstvak heel op zijn plaats. Gratis, er wordt niets geüpload.",
+   "h1": ".pub omzetten naar PowerPoint (.pptx)",
+   "lead": "Sleep je Publisher-bestand hieronder en download een PowerPoint-presentatie met één dia per pagina, hetzelfde formaat en elk tekstvak, elke afbeelding en vorm op zijn plaats. Tekstvakken blijven heel en bewerkbaar, ze worden niet in regels geknipt.",
+   "how_h": "Zo zet je een .pub-bestand om naar PowerPoint",
+   "steps": [
+    "Sleep een of meer .pub-bestanden in het vak hierboven. De omzetting gebeurt in je browser: er wordt niets geüpload.",
+    "Controleer het voorbeeld van elke pagina en de lijst van wat niet omgezet kan worden.",
+    "Klik op PowerPoint (.pptx). Open het bestand in PowerPoint, PowerPoint voor het web, Google Presentaties, Keynote of LibreOffice Impress.",
+    "Om het af te drukken zoals het origineel, houd je de diagrootte: dat is het paginaformaat van Publisher."
+   ]
+  }
+ },
+ "word": {
+  "en": {
+   "slug": "pub-to-word",
+   "title": "PUB to Word converter – Publisher file to editable .docx, free",
+   "desc": "Convert a Publisher .pub file to an editable Word .docx online: text in reading order, fonts, pictures and tables. Free, nothing uploaded.",
+   "h1": "Convert .pub to Word (.docx)",
+   "lead": "Drop your Publisher file below and download a Word document with all the text in reading order, with its fonts, sizes and colours, the pictures and the tables. Best when you want to rework the text; for the layout, take the PowerPoint version.",
+   "how_h": "How to convert a .pub file to Word",
+   "steps": [
+    "Drop the .pub file in the box above. Nothing is uploaded.",
+    "Click Word (.docx).",
+    "Open it in Word, Word for the web, Google Docs, Pages or LibreOffice Writer. Each Publisher page starts on a new page.",
+    "Need the exact layout? Download the PowerPoint version too: there each box stays at its place."
+   ]
+  },
+  "fr": {
+   "slug": "pub-en-word",
+   "title": "Convertir PUB en Word – fichier Publisher en .docx modifiable, gratuit",
+   "desc": "Convertissez un fichier Publisher .pub en Word .docx modifiable en ligne : texte dans l’ordre de lecture, polices, images et tableaux. Gratuit, rien n’est envoyé.",
+   "h1": "Convertir un .pub en Word (.docx)",
+   "lead": "Déposez votre fichier Publisher ci-dessous et téléchargez un document Word avec tout le texte dans l’ordre de lecture, ses polices, tailles et couleurs, les images et les tableaux. Idéal pour retravailler le texte ; pour la mise en page, prenez la version PowerPoint.",
+   "how_h": "Comment convertir un fichier .pub en Word",
+   "steps": [
+    "Déposez le fichier .pub dans le cadre ci-dessus. Rien n’est envoyé.",
+    "Cliquez sur Word (.docx).",
+    "Ouvrez-le dans Word, Word pour le web, Google Docs, Pages ou LibreOffice Writer. Chaque page Publisher commence sur une nouvelle page.",
+    "Besoin de la mise en page exacte ? Téléchargez aussi la version PowerPoint : chaque zone y reste à sa place."
+   ]
+  },
+  "de": {
+   "slug": "pub-in-word",
+   "title": "PUB in Word umwandeln – Publisher-Datei als bearbeitbares .docx, kostenlos",
+   "desc": "Publisher-Datei (.pub) online in bearbeitbares Word (.docx) umwandeln: Text in Lesereihenfolge, Schriften, Bilder und Tabellen. Kostenlos, kein Upload.",
+   "h1": ".pub in Word (.docx) umwandeln",
+   "lead": "Ziehen Sie Ihre Publisher-Datei hierher und laden Sie ein Word-Dokument mit dem gesamten Text in Lesereihenfolge herunter, mit Schriften, Größen und Farben, Bildern und Tabellen. Ideal, um den Text zu überarbeiten; für das Layout nehmen Sie die PowerPoint-Version.",
+   "how_h": "So wandeln Sie eine .pub-Datei in Word um",
+   "steps": [
+    "Ziehen Sie die .pub-Datei in das Feld oben. Nichts wird hochgeladen.",
+    "Klicken Sie auf Word (.docx).",
+    "Öffnen Sie sie in Word, Word im Web, Google Docs, Pages oder LibreOffice Writer. Jede Publisher-Seite beginnt auf einer neuen Seite.",
+    "Sie brauchen das genaue Layout? Laden Sie auch die PowerPoint-Version: dort bleibt jedes Feld an seinem Platz."
+   ]
+  },
+  "it": {
+   "slug": "pub-in-word",
+   "title": "Convertire PUB in Word – file Publisher in .docx modificabile, gratis",
+   "desc": "Converti un file Publisher .pub in Word .docx modificabile online: testo in ordine di lettura, caratteri, immagini e tabelle. Gratis, nessun caricamento.",
+   "h1": "Convertire un .pub in Word (.docx)",
+   "lead": "Trascina qui il tuo file Publisher e scarica un documento Word con tutto il testo in ordine di lettura, con caratteri, dimensioni e colori, le immagini e le tabelle. Ideale per rielaborare il testo; per l’impaginazione usa la versione PowerPoint.",
+   "how_h": "Come convertire un file .pub in Word",
+   "steps": [
+    "Trascina il file .pub nel riquadro qui sopra. Nulla viene caricato.",
+    "Clicca su Word (.docx).",
+    "Aprilo in Word, Word per il web, Documenti Google, Pages o LibreOffice Writer. Ogni pagina di Publisher inizia su una nuova pagina.",
+    "Ti serve l’impaginazione esatta? Scarica anche la versione PowerPoint: lì ogni casella resta al suo posto."
+   ]
+  },
+  "nl": {
+   "slug": "pub-naar-word",
+   "title": "PUB naar Word omzetten – Publisher-bestand naar bewerkbare .docx, gratis",
+   "desc": "Zet een Publisher .pub-bestand online om naar een bewerkbare Word .docx: tekst in leesvolgorde, lettertypen, afbeeldingen en tabellen. Gratis, er wordt niets geüpload.",
+   "h1": ".pub omzetten naar Word (.docx)",
+   "lead": "Sleep je Publisher-bestand hieronder en download een Word-document met alle tekst in leesvolgorde, met lettertypen, groottes en kleuren, de afbeeldingen en de tabellen. Ideaal om de tekst te herwerken; voor de opmaak neem je de PowerPoint-versie.",
+   "how_h": "Zo zet je een .pub-bestand om naar Word",
+   "steps": [
+    "Sleep het .pub-bestand in het vak hierboven. Er wordt niets geüpload.",
+    "Klik op Word (.docx).",
+    "Open het in Word, Word voor het web, Google Documenten, Pages of LibreOffice Writer. Elke Publisher-pagina begint op een nieuwe pagina.",
+    "Exacte opmaak nodig? Download ook de PowerPoint-versie: daar blijft elk vak op zijn plaats."
+   ]
+  }
+ },
+ "open": {
+  "en": {
+   "slug": "open-pub-file-without-publisher",
+   "title": "Open a .pub file without Publisher – free, in your browser",
+   "desc": "No Publisher any more? Open a .pub file in your browser and turn it into PowerPoint, Word or text you can edit. Free, nothing uploaded.",
+   "h1": "Open a Publisher .pub file without Publisher",
+   "lead": "Publisher was removed from Microsoft 365 in October 2026, and nothing else opens .pub files directly. Drop the file here: you see its pages at once, and you can save it as PowerPoint (layout kept), Word (text kept) or plain text.",
+   "how_h": "How to open a .pub file without Publisher",
+   "steps": [
+    "Drop the .pub file in the box above (or click “Choose files”). It is read in your browser, not uploaded.",
+    "Look through the pages in the preview.",
+    "To edit it, download the PowerPoint version (closest to the original layout) or the Word version (for the text).",
+    "Other free options: LibreOffice Draw opens .pub files on a computer; Publisher itself still runs if it is installed as Office 2021 or older."
+   ]
+  },
+  "fr": {
+   "slug": "ouvrir-fichier-pub-sans-publisher",
+   "title": "Ouvrir un fichier .pub sans Publisher – gratuit, dans le navigateur",
+   "desc": "Plus de Publisher ? Ouvrez un fichier .pub dans votre navigateur et transformez-le en PowerPoint, Word ou texte modifiable. Gratuit, rien n’est envoyé.",
+   "h1": "Ouvrir un fichier Publisher .pub sans Publisher",
+   "lead": "Publisher a été retiré de Microsoft 365 en octobre 2026, et aucun autre logiciel courant n’ouvre directement les fichiers .pub. Déposez le fichier ici : vous voyez ses pages tout de suite, et vous pouvez l’enregistrer en PowerPoint (mise en page conservée), en Word (texte conservé) ou en texte.",
+   "how_h": "Comment ouvrir un fichier .pub sans Publisher",
+   "steps": [
+    "Déposez le fichier .pub dans le cadre ci-dessus (ou cliquez sur « Choisir des fichiers »). Il est lu dans votre navigateur, pas envoyé.",
+    "Parcourez les pages dans l’aperçu.",
+    "Pour le modifier, téléchargez la version PowerPoint (la plus proche de la mise en page) ou la version Word (pour le texte).",
+    "Autres solutions gratuites : LibreOffice Draw ouvre les fichiers .pub sur ordinateur ; Publisher fonctionne encore s’il est installé avec Office 2021 ou plus ancien."
+   ]
+  },
+  "de": {
+   "slug": "publisher-datei-oeffnen-ohne-publisher",
+   "title": "Publisher-Datei öffnen ohne Publisher – kostenlos im Browser",
+   "desc": "Kein Publisher mehr? Öffnen Sie eine .pub-Datei im Browser und machen Sie daraus PowerPoint, Word oder bearbeitbaren Text. Kostenlos, kein Upload.",
+   "h1": "Publisher-Datei (.pub) ohne Publisher öffnen",
+   "lead": "Publisher wurde im Oktober 2026 aus Microsoft 365 entfernt, und kein anderes gängiges Programm öffnet .pub-Dateien direkt. Ziehen Sie die Datei hierher: Sie sehen sofort ihre Seiten und können sie als PowerPoint (Layout bleibt), Word (Text bleibt) oder Text speichern.",
+   "how_h": "So öffnen Sie eine .pub-Datei ohne Publisher",
+   "steps": [
+    "Ziehen Sie die .pub-Datei in das Feld oben (oder klicken Sie auf „Dateien auswählen“). Sie wird im Browser gelesen, nicht hochgeladen.",
+    "Blättern Sie in der Vorschau durch die Seiten.",
+    "Zum Bearbeiten laden Sie die PowerPoint-Version (nächst am Original-Layout) oder die Word-Version (für den Text).",
+    "Weitere kostenlose Wege: LibreOffice Draw öffnet .pub-Dateien am Computer; Publisher läuft noch, wenn es mit Office 2021 oder älter installiert ist."
+   ]
+  },
+  "it": {
+   "slug": "aprire-file-pub-senza-publisher",
+   "title": "Aprire un file .pub senza Publisher – gratis, nel browser",
+   "desc": "Niente più Publisher? Apri un file .pub nel browser e trasformalo in PowerPoint, Word o testo modificabile. Gratis, nessun caricamento.",
+   "h1": "Aprire un file Publisher .pub senza Publisher",
+   "lead": "Publisher è stato tolto da Microsoft 365 a ottobre 2026, e nessun altro programma comune apre direttamente i file .pub. Trascina qui il file: vedi subito le sue pagine e puoi salvarlo come PowerPoint (impaginazione mantenuta), Word (testo mantenuto) o testo.",
+   "how_h": "Come aprire un file .pub senza Publisher",
+   "steps": [
+    "Trascina il file .pub nel riquadro qui sopra (o clicca su “Scegli i file”). Viene letto nel browser, non caricato.",
+    "Sfoglia le pagine nell’anteprima.",
+    "Per modificarlo, scarica la versione PowerPoint (la più vicina all’impaginazione originale) o la versione Word (per il testo).",
+    "Altre soluzioni gratuite: LibreOffice Draw apre i file .pub sul computer; Publisher funziona ancora se installato con Office 2021 o precedente."
+   ]
+  },
+  "nl": {
+   "slug": "pub-bestand-openen-zonder-publisher",
+   "title": "Een .pub-bestand openen zonder Publisher – gratis, in je browser",
+   "desc": "Geen Publisher meer? Open een .pub-bestand in je browser en maak er een bewerkbare PowerPoint, Word of tekst van. Gratis, er wordt niets geüpload.",
+   "h1": "Een Publisher .pub-bestand openen zonder Publisher",
+   "lead": "Publisher is in oktober 2026 uit Microsoft 365 gehaald, en geen ander gangbaar programma opent .pub-bestanden rechtstreeks. Sleep het bestand hierheen: je ziet meteen de pagina’s en kunt het opslaan als PowerPoint (opmaak blijft), Word (tekst blijft) of tekst.",
+   "how_h": "Zo open je een .pub-bestand zonder Publisher",
+   "steps": [
+    "Sleep het .pub-bestand in het vak hierboven (of klik op “Bestanden kiezen”). Het wordt in je browser gelezen, niet geüpload.",
+    "Blader door de pagina’s in het voorbeeld.",
+    "Om het te bewerken download je de PowerPoint-versie (het dichtst bij de originele opmaak) of de Word-versie (voor de tekst).",
+    "Andere gratis mogelijkheden: LibreOffice Draw opent .pub-bestanden op een computer; Publisher werkt nog als het met Office 2021 of ouder geïnstalleerd is."
+   ]
+  }
+ }
+}

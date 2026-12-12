@@ -1,0 +1,15 @@
+pub-convert: NOTICE
+
+lib/pub.js is a JavaScript port of parts of libmspub (https://git.libreoffice.org/libmspub, mirror
+https://github.com/LibreOffice/libmspub): MSPUBParser.cpp, MSPUBParser2k.cpp, MSPUBCollector.cpp, ColorReference.cpp
+and the constant headers. libmspub is subject to the Mozilla Public License, v. 2.0, and so is lib/pub.js (its header
+says so). You can obtain a copy of the MPL at http://mozilla.org/MPL/2.0/. The source of lib/pub.js is this file itself.
+
+Everything else (lib/cfb.js, lib/ooxml.js, web/, build.py, tests/) is our own, under the MIT License (LICENSE).
+lib/zip.js comes from our sibling project clip-convert (MIT).
+
+Reference only, no code copied: Apache POI HPBF (Apache-2.0), [MS-ODRAW] and [MS-CFB] specifications.
+
+Test files: see tests/fixtures/SOURCES.md (Apache POI and Apache Tika test data, Apache-2.0).
+
+Not affiliated with Microsoft. Publisher, PowerPoint and Word are trademarks of Microsoft.
